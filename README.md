@@ -1,18 +1,15 @@
 ### Hi, I'm JaeWon 👋
 
-문서 파싱 엔진과 웹 에디터 확장 도구를 주로 개발하고 있습니다.  
-데이터 구조를 먼저 설계하고, 유지보수하기 좋은 깔끔한 코드와 UI를 만드는 데 관심이 많습니다.
+C# / .NET 기반으로 XML(OpenXML) 문서 파싱 엔진과 백엔드 서비스를 주로 개발하고 있습니다.  
+복잡한 문서 구조를 데이터 관점에서 먼저 설계하고, 실무 워크플로우의 병목을 줄이는 도구를 만드는 데 집중합니다.
 
-#### 💻 What I'm Working On
-- **Document Processing & Diff Engine:** OpenXML 기반 문서 변환 파이프라인 및 XML/문서 구조 분석, 폰트/레이아웃 렌더링 이슈 해결
-- **Web & Browser Extension:** Chrome/Edge 확장 프로그램 및 웹 에디터(AEM, OCMS 등) 연동 맞춤법/문법 검사 서비스 개발
+#### 💻 What I'm Working On & Experience
+- **XML & Document Processing:** OpenXML 기반 문서 변환 파이프라인 구축, XML 구조 분석 및 Diff 알고리즘 구현
+- **Simulator & Manual Workflow (LGEnsol Project):** 시뮬레이터 개발·매뉴얼 제작 간 데이터/현황 비동기화 문제를 해결하기 위한 클라우드 기반 통합 워크스페이스 기획 및 구축
+- **Backend & Web Extension:** 문서/텍스트 처리를 위한 API 서버 구축 및 웹 에디터 연동 브라우저 확장 프로그램 개발
 - **Desktop Tools:** `.NET Framework / WPF` 기반의 시스템 및 리소스 분석 도구 (`TaskLens`)
 
 #### 🛠 Tech Stack
-- **Backend & Desktop:** `C#` `.NET Framework` `ASP.NET Core` `WPF` `OpenXML`
-- **Frontend & Extension:** `TypeScript` `JavaScript` `Next.js` `Nuxt` `Chrome Extension API`
-- **Database & Infra:** `PostgreSQL` `MySQL` `Oracle XE` `Redis` `Prisma` `Docker`
-
-#### 📌 Etc.
-- 컴퓨터과학과 재학 중 (한국방송통신대학교)
-- 정보처리기능사 / SW개발 L5
+- **Core:** `C#` `.NET Framework` `ASP.NET Core` `WPF` `OpenXML` `XML`
+- **Database & Infra:** `PostgreSQL` `MySQL` `Oracle XE` `Redis` `Docker`
+- **Web & Etc:** `JavaScript` `TypeScript` `Next.js` `Chrome Extension API`
