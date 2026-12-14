@@ -1,23 +1,18 @@
-<h1 align="center">👋 Hi, I'm JaeW0n</h1>
-<p align="center">
-  🧩 Junior Developer • WPF Enthusiast • Layout Lover
-</p>
+### Hi, I'm JaeWon 👋
 
----
+문서 파싱 엔진과 웹 에디터 확장 도구를 주로 개발하고 있습니다.  
+데이터 구조를 먼저 설계하고, 유지보수하기 좋은 깔끔한 코드와 UI를 만드는 데 관심이 많습니다.
 
-### 🛠️ About Me
+#### 💻 What I'm Working On
+- **Document Processing & Diff Engine:** OpenXML 기반 문서 변환 파이프라인 및 XML/문서 구조 분석, 폰트/레이아웃 렌더링 이슈 해결
+- **Web & Browser Extension:** Chrome/Edge 확장 프로그램 및 웹 에디터(AEM, OCMS 등) 연동 맞춤법/문법 검사 서비스 개발
+- **Desktop Tools:** `.NET Framework / WPF` 기반의 시스템 및 리소스 분석 도구 (`TaskLens`)
 
-- 🎓 컴퓨터공학 전공 중인 주니어 개발자입니다.
-- 🧩 실무와 프로젝트에서 **WPF 기반 UI 구성과 구조 설계**를 경험하며, 특히 복잡한 Grid 구현함에 있어 능숙합니다.
-- 💾 **XML 데이터를 활용한 시뮬레이터 구축** 경험이 있으며, 실제 환경과 유사한 흐름을 구현하는 데 집중하고 있습니다.
-- ⚙️ 현재는 `.NET Framework + WPF` 기반의 리소스 분석 도구 `TaskLens`를 개발 중입니다.
+#### 🛠 Tech Stack
+- **Backend & Desktop:** `C#` `.NET Framework` `ASP.NET Core` `WPF` `OpenXML`
+- **Frontend & Extension:** `TypeScript` `JavaScript` `Next.js` `Nuxt` `Chrome Extension API`
+- **Database & Infra:** `PostgreSQL` `MySQL` `Oracle XE` `Redis` `Prisma` `Docker`
 
-
-### 🧰 Tech Stack
-
-```txt
-Languages   : C#
-Frameworks  : .NET Framework 4.8, WPF
-Patterns    : MVVM
-Tools       : Visual Studio, Git
-Strengths   : Grid, Layout 구성, 실시간 UI 갱신
+#### 📌 Etc.
+- 컴퓨터과학과 재학 중 (한국방송통신대학교)
+- 정보처리기능사 / SW개발 L5
